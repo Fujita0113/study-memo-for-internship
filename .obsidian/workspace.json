@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "dd9b3a8bbcf1e3ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "26adb599d80e1b89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e0db9e9c0aec30a3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "memo/Microsoft Agent 365 SDK キャッチアップ（タスク１）.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Microsoft Agent 365 SDK キャッチアップ（タスク１）"
+            }
+          },
+          {
+            "id": "a3bca6dd5e77dc19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "diary/2026/1月/2026-1-9.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-1-9"
+            }
+          },
+          {
+            "id": "db395603ed7b72f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "diary/2026/1月/2026-1-11.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-1-11"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6ab6faf6bbc28fe2",
+    "type": "split",
+    "children": [
+      {
+        "id": "3627befb5b474121",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e81e0e7f706e8e1b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "f021f08b56fb6085",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "45dea335e52f10cb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7b87ea0324e97e3b",
+    "type": "split",
+    "children": [
+      {
+        "id": "ebdf35518f2980b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b74fb7905d3c1ee",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "memo/Microsoft Agent 365 SDK キャッチアップ（タスク１）.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Microsoft Agent 365 SDK キャッチアップ（タスク１）へのバックリンク"
+            }
+          },
+          {
+            "id": "b30cd838a0ea7f6d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "memo/Microsoft Agent 365 SDK キャッチアップ（タスク１）.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Microsoft Agent 365 SDK キャッチアップ（タスク１）からのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "db17c6d8cbc746c1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "476a9ce20462b5f1",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "e8b10dd6d69896d0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "diary/2026/1月/2026-1-11.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2026-1-11のアウトライン"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "db395603ed7b72f3",
+  "lastOpenFiles": [
+    "README.md",
+    "diary/2026/1月/2026-01-08.md",
+    "diary/2026/1月/2026-1-9.md",
+    "diary/2026/1月/2026-1-11.md",
+    "memo/Microsoft Agent 365 SDK キャッチアップ（タスク１）.md",
+    "memo/勤怠について.md",
+    "diary/2026/1月",
+    "diary/2026",
+    "タスク概要.md",
+    "AutoGen/概要.md",
+    "Welcome.md",
+    "AutoGen",
+    "memo",
+    "diary"
+  ]
+}
